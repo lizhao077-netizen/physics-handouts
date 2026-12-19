@@ -291,6 +291,28 @@ details.ans summary:hover { filter: brightness(.97); }
 .mini { font-size: 13.5px; color: var(--ink2); margin: 6px 0; }
 @media print { .flowchips { break-inside: avoid; } }
 
+/* 中等难度：实验题 / 解答题（多小问） */
+.q .qtype.exp { background: #fdeee2; color: #b45309; }
+.q .qtype.sol { background: #e6f0ff; color: #1d4ed8; }
+.q .qdiff {
+  display: inline-block; margin-left: 7px; vertical-align: 1px;
+  padding: 1px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+  color: #0d6b6f; background: #e3f4f2; border: 1px solid #c4e7e3;
+}
+.q .qstem { display: inline; }
+.q .qfig { margin: 10px 0 2px; overflow-x: auto; }
+.q .qfig > svg { display: block; width: 100%; max-width: 560px; height: auto; }
+.q .qfig figure.fig { margin: 0; max-width: 560px; }
+.q .qfig figure.fig figcaption { font-size: 12px; margin-top: 4px; text-align: left; }
+.q .qfig table.tbl { font-size: 13.5px; margin: 2px 0 4px; }
+.subqs { margin: 8px 0 0; padding: 0; list-style: none; }
+.subqs li { margin: 4px 0; line-height: 1.78; }
+.subas { margin: 0; padding: 0; list-style: none; }
+.subas li { margin: 5px 0; line-height: 1.75; }
+.subqs li b { color: var(--ink); margin-right: 2px; }
+.subas li b { color: var(--ink); margin-right: 2px; }
+.subas table.tbl { font-size: 13px; margin: 6px 0 2px; }
+
 </style>
 </head>
 <body>
@@ -330,8 +352,8 @@ details.ans summary:hover { filter: brightness(.97); }
     <p class="sub">按本地讲义的拆分方式，把两张知识导图拆成 19 个小节：每一节都有知识点讲解、图解、易错提醒，以及从本地讲义教师版里挑出的典型练习题（第九年级全册第十九章→第二十章顺序）。</p>
     <div class="chips">
       <span><b>19</b> 个知识小节</span>
-      <span><b>18</b> 幅知识图解</span>
-      <span><b>92</b> 道练习题（全部附答案与解析）</span>
+      <span><b>19</b> 幅知识图解</span>
+      <span><b>103</b> 道练习题（全部附答案与解析）</span>
       <span>题目与解析出自本地学而思讲义（人教版 · 九年级全册）教师版</span>
     </div>
     <p class="hint">答案默认收起：先自己想一想，再点 <kbd>查看答案与解析</kbd> 核对；导航栏右侧可一键 <kbd>展开全部答案</kbd>。建议使用 Chrome / Edge，按 Ctrl+P 可直接打印。</p>
@@ -578,7 +600,7 @@ details.ans summary:hover { filter: brightness(.97); }
   </div>
 
   <div class="quiz" id="quiz-h4" data-quiz="h4">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 6 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 7 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《家庭电路》《习题集 生活用电A1》《习题集 生活用电A3》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="single" data-qid="h4-1"><div class="stem"><div class="qno">1</div><div class="text">用来辨别家庭电路中的火线和零线的工具是（ ）<div class="opts"><span><b>A.</b>电流表</span><span><b>B.</b>电压表</span><span><b>C.</b>电能表</span><span><b>D.</b>测电笔</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A。电流表是测量电流的，不符合题意。 B。电压表是测量电压的，不符合题意。 C。电能表是测量电功的仪表，不符合题意。 D。测电笔的用途是辨别家庭电路中的火线和零线的。符合题意。 故选D。</p><p class="asrc">来源：《习题集 生活用电A1》（教师版）· 第 1 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="h4-2"><div class="stem"><div class="qno">2</div><div class="text">测电笔是电工常用的工具，正常使用时手指接触笔尾金属电极人不会触电，其原因是因为测电笔中安装有（ ）<div class="opts"><span><b>A.</b>金属电极（笔尖）</span><span><b>B.</b>高电阻</span><span><b>C.</b>氖管</span><span><b>D.</b>弹簧</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">B</span></p><p><strong>解析：</strong>由测电笔的结构可知，测电笔中的高电阻、氖管、弹簧、金属电极是串联的；其中，高电阻的作用是减小电路中的电流，对人起保护作用。 故选B。</p><p class="asrc">来源：《习题集 生活用电A1》（教师版）· 第 2 题</p></div></details></article>
@@ -586,6 +608,10 @@ details.ans summary:hover { filter: brightness(.97); }
 <article class="q" data-type="single" data-qid="h4-4"><div class="stem"><div class="qno">4</div><div class="text">有关测电笔的使用，下列说法正确的是（ ）<div class="opts"><span><b>A.</b>氖管发光时测电笔接触的是零线</span><span><b>B.</b>使用时手可以接触测电笔的任何部位</span><span><b>C.</b>测电笔不能用来辨别电池的正负极</span><span><b>D.</b>测电笔与手接触的部分都是绝缘体</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">C</span></p><p><strong>解析：</strong>A。当测电笔笔尖接触火线时，氖管发光的是火线，氖管不发光的零线，故说法错误； B。使用测电笔时，笔尖接触要检测的导线，因此手不能接触笔尖金属体，故说法错误； C。测电笔是来鉴别火线与零线的，不能辨别电池的正负极，故说法正确； D。使用测电笔时，笔尖接触要检测的导线，手接触笔尾金属体，故说法错误。 故选C。</p><p class="asrc">来源：《家庭电路》（教师版）· 第 5 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="h4-5"><div class="stem"><div class="qno">5</div><div class="text">家庭电路中，能使测电笔氖管发光的电线是（ ）<div class="opts"><span><b>A.</b>火线</span><span><b>B.</b>零线</span><span><b>C.</b>地线</span><span><b>D.</b>以上三根线都能</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">A</span></p><p><strong>解析：</strong>在正确使用测电笔的前提下，测电笔接触火线时，里面的氖管会发光，接触零线和地线时氖管不发光。 故选A。</p><p class="asrc">来源：《习题集 生活用电A3》（教师版）· 第 1 题</p></div></details></article>
 <article class="q" data-type="fill" data-qid="h4-6"><div class="stem"><div class="qno">6</div><div class="text"><span class="qtype fill">填空</span>我国家庭照明电路的火线和零线之间的正常电压为 <span class="blank" aria-label="空"></span> V，为了保障用电安全，统一规定三个孔眼的三线插座的左孔应接 <span class="blank" aria-label="空"></span>（火线、零线、地线）．</div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">220；零线</span></p><p><strong>解析：</strong>（1）我国家庭电路的火线和零线之间的电压是 220 V；（2）三孔插座的左孔接零线。</p><p class="asrc">来源：《习题集 生活用电A1》（教师版）· 第 2 题</p></div></details></article>
+<article class="q" data-type="exp" data-qid="h4-7"><div class="stem"><div class="qno">7</div><div class="text"><span class="qtype exp">实验题</span><span class="qdiff">中等</span><span class="qstem">下面是小王和小明在“练习使用测电笔”的实验探究中所做的记录，已知测电笔正常，二人的操作无错误，请你和他们一起分析：</span><div class="qfig"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>操作现象</th><th>测插座左插孔</th><th>测插座右插孔</th></tr></thead>
+<tbody><tr><td>A 插座</td><td>氖管不发光</td><td>氖管不发光</td></tr>
+<tr><td>B 插座</td><td>氖管不发光</td><td>氖管发光</td></tr>
+<tr><td>C 插座</td><td>氖管发光</td><td>氖管不发光</td></tr></tbody></table></div></div><ul class="subqs"><li><b>（1）</b>实验所用的三个插座中，正常的是：<span class="blank" aria-label="空"></span>．</li><li><b>（2）</b>分析不正常的插座故障或装配错误可能是：<span class="blank" aria-label="空"></span>．</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>B 插座。</li><li><b>（2）</b>A 插座未接火线；C 插座零线、火线接反了。</li></ul><p><strong>解析：</strong>测电笔接触火线时氖管发光，接触零线时不发光。三孔插座接线要求“左零右火、上接地”，所以正常插座应是左孔不发光、右孔发光：B 正常。A 两孔都不发光，说明火线没有接入；C 左孔发光、右孔不发光，说明零线与火线接反了。</p><p class="tipk"><strong>点拨：</strong>判断插座接线：用测电笔分别测左右孔——右孔（火线）发光、左孔（零线）不发光才正确。</p><p class="asrc">来源：《习题集 生活用电B3》（教师版）测电笔练习第 5 题</p></div></details></article>
 </div>
 </section>
 
@@ -935,7 +961,7 @@ details.ans summary:hover { filter: brightness(.97); }
   </article>
 
   <div class="quiz" id="quiz-h7" data-quiz="h7">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 6 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 7 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《家庭电路中电流过大的原因》《习题集 生活用电B1》《习题集 安全用电B》《生活用电--章节测试》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="fill" data-qid="h7-1"><div class="stem"><div class="qno">1</div><div class="text"><span class="qtype fill">填空</span>引起电路中电流过大的原因有两个：一是 <span class="blank" aria-label="空"></span>；二是 <span class="blank" aria-label="空"></span>．</div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">短路；用电器总功率过大</span></p><p><strong>解析：</strong>家庭电路中电流过大的原因有两种：一是短路，二是用电器总功率过大。</p><p class="asrc">来源：《习题集 生活用电B1》（教师版）· 第 1 题</p></div></details></article>
 <article class="q" data-type="fill" data-qid="h7-2"><div class="stem"><div class="qno">2</div><div class="text"><span class="qtype fill">填空</span>家庭电路中用电器的总功率减小时，电路中的总电流 <span class="blank" aria-label="空"></span>．（选填“增大”或“减小”）</div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">减小</span></p><p><strong>解析：</strong>根据公式 P＝UI 可知，电源电压不变，总功率减小时，电路中的总电流也减小。</p><p class="asrc">来源：《家庭电路中电流过大的原因》（教师版）· 例题1</p></div></details></article>
@@ -943,6 +969,20 @@ details.ans summary:hover { filter: brightness(.97); }
 <article class="q" data-type="single" data-qid="h7-4"><div class="stem"><div class="qno">4</div><div class="text">在生活中，我们会遇到这些情况：①开关中的两个线头相碰；②插头中的两个线头相碰；③电路中增加了大功率的用电器；④户外输电线绝缘皮损坏。上述情况中，可能引起家庭电路保险丝熔断或空气开关跳闸的是（ ）<div class="opts"><span><b>A.</b>①②</span><span><b>B.</b>②③</span><span><b>C.</b>②④</span><span><b>D.</b>①②③</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">B</span></p><p><strong>解析：</strong>（1）开关中的两个线头相碰，会导致开关无法控制用电器，用电器将一直工作，但不会导致电流过大。 （2）会导致用电器短路，会导致电流过大。 （3）会导致用电器的总功率过大，会导致电流过大。 （4）户外线短路，不会烧毁家庭电路中的保险丝。 故选B。</p><p class="asrc">来源：《习题集 生活用电B1》（教师版）· 第 5 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="h7-5"><div class="stem"><div class="qno">5</div><div class="text">在一个寒冷的冬天，小明家来了许多客人，当他刚把第二个电烤炉接入电路中时，家里所有的灯突然熄灭，电烤炉也不发热，检查后发现保险丝断了。导致保险丝烧断的原因可能是（ ）<div class="opts"><span><b>A.</b>电路中用电器的总功率过大</span><span><b>B.</b>第二个电烤炉的电阻丝烧断了</span><span><b>C.</b>灯泡的灯丝烧断了</span><span><b>D.</b>开关接触不良</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">A</span></p><p><strong>解析：</strong>由于电烤炉的电功率过大，当把电烤炉接入电路中时，电路中的电流过大，保险丝迅速发热熔断，避免损坏电路。 故选A。</p><p class="asrc">来源：《习题集 安全用电B》（教师版）· 第 5 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="h7-6"><div class="stem"><div class="qno">6</div><div class="text">下列现象不会引起家庭电路发生火灾的是（ ）<div class="opts"><span><b>A.</b>用电器总功率过大</span><span><b>B.</b>短路</span><span><b>C.</b>开关内两根线相碰</span><span><b>D.</b>线路连接处接触不良</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">C</span></p><p><strong>解析：</strong>A。家庭电路的电压是不变的，用电器的总功率过大，电路中的电流就会过大，导线上产生的热量过多，会引起火灾，不符合题意； B。短路，电路中的电阻几乎为零，通过导线的电流很大，也会因此发生火灾，不符合题意； C。开关是接在火线上的，开关内两根线相碰就相当于开关闭合，不会导致电流过大，也就不会引起火灾，符合题意； D。由于接触不良导致连接处的电阻变大，电流一定时，在一定时间内，连接处产生的电热增多，此处温度升高会引起火灾，不符合题意。 故选C。</p><p class="asrc">来源：《生活用电--章节测试》（教师版）· 第 9 题</p></div></details></article>
+<article class="q" data-type="sol" data-qid="h7-7"><div class="stem"><div class="qno">7</div><div class="text"><span class="qtype sol">解答题</span><span class="qdiff">中等</span><span class="qstem">小明家新买的电热水器的铭牌信息如下：</span><div class="qfig"><div class="tbl-wrap"><table class="tbl" style="max-width:320px"><tbody><tr><th>额定电压</th><td>220 V</td></tr>
+<tr><th>额定功率</th><td>2200 W</td></tr><tr><th>重量</th><td>3 kg</td></tr></tbody></table></div><div class="qfig"><svg viewBox="0 0 360 132" role="img" aria-label="两脚插头和三脚插头">
+  <rect x="20" y="14" width="140" height="104" rx="10" fill="#f7fafc" stroke="#dbe5f0"/>
+  <rect x="62" y="34" width="56" height="46" rx="10" fill="#475569"/>
+  <rect x="72" y="78" width="10" height="26" rx="2" fill="#94a3b8"/>
+  <rect x="98" y="78" width="10" height="26" rx="2" fill="#94a3b8"/>
+  <text x="90" y="30" text-anchor="middle" class="sm">A</text>
+  <rect x="200" y="14" width="140" height="104" rx="10" fill="#f7fafc" stroke="#dbe5f0"/>
+  <path d="M242 44 h56 l10 44 h-76 z" fill="#475569"/>
+  <rect x="258" y="28" width="10" height="22" rx="2" fill="#94a3b8"/>
+  <rect x="250" y="84" width="10" height="24" rx="2" fill="#94a3b8" transform="rotate(12 255 96)"/>
+  <rect x="280" y="84" width="10" height="24" rx="2" fill="#94a3b8" transform="rotate(-12 285 96)"/>
+  <text x="270" y="30" text-anchor="middle" class="sm">B</text>
+</svg></div></div><ul class="subqs"><li><b>（1）</b>为了安全用电，该电热水器的电源线插头应该是下图中的 <span class="blank" aria-label="空"></span>（选填“A”或“B”）图。</li><li><b>（2）</b>电热水器正常工作时的电流是多少？</li><li><b>（3）</b>电热水器正常工作 30 分钟消耗多少电能？</li><li><b>（4）</b>如果小明家的电能表的规格是“220V 15A”，他在用电热水器的时候，还能不能同时用“220V 110W”的电脑？请通过计算回答。</li><li><b>（5）</b>若将此电热水器接入 110V 电路中，它的实际功率是多少？（设电热水器的电阻不变）</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>B（三脚插头）。电热水器有金属外壳，使用三脚插头可使金属外壳接地，防止外壳漏电时发生触电事故。</li><li><b>（2）</b>I额 = P额 / U额 = 2200 W / 220 V = 10 A。</li><li><b>（3）</b>W = P额·t = 2.2 kW × 0.5 h = 1.1 kW·h（即 3.96×10⁶ J）。</li><li><b>（4）</b>能。电能表允许接入的最大总功率 P总 = U总·I总 = 220 V × 15 A = 3300 W；电热水器与电脑同时工作的总功率 P′ = P额 + P电脑 = 2200 W + 110 W = 2310 W。因为 P′ = 2310 W < 3300 W，所以能同时使用。</li><li><b>（5）</b>电热水器的电阻 R = U额² / P额 = (220 V)² / 2200 W = 22 Ω；接在 110 V 电路中时，P实 = U实² / R = (110 V)² / 22 Ω = 550 W。</li></ul><p><strong>解析：</strong>（4）比较用电器总功率与电能表允许的最大功率：P总 = U I = 220 V×15 A = 3300 W。（5）电阻不变时 P = U²/R，电压变为原来的一半，实际功率变为原来的四分之一：2200 W ÷ 4 = 550 W。</p><p class="tipk"><strong>点拨：</strong>铭牌上的“额定电压、额定功率”是最关键的已知量：I = P/U，R = U²/P。</p><p class="asrc">来源：《生活用电--章节测试》（教师版）六、计算第 1 题</p></div></details></article>
 </div>
 </section>
 
@@ -1052,12 +1092,40 @@ details.ans summary:hover { filter: brightness(.97); }
   </div>
 
   <div class="quiz" id="quiz-h9" data-quiz="h9">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 4 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 5 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《安全用电》《生活用电--章节测试》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="single" data-qid="h9-1"><div class="stem"><div class="qno">1</div><div class="text">下列说法正确的是（ ）<div class="opts"><span><b>A.</b>只要有电流通过人体，就会触电</span><span><b>B.</b>只有高压线路才会发生触电</span><span><b>C.</b>只要不接触高压线路就不会触电</span><span><b>D.</b>人站在干燥的木凳上，一只手接触火线，不会触电</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A。有电流通过人体，但电流非常小时，不会发生触电事故，如干电池的电流、测电笔使用时的电流等，故A错误； B。触电包括高压触电和低压触电，当人接触大于电压时，都能发生触电事故，故B错误； C。根据安全用电原则可知，不靠近高压电，因此高压不只是接触才会发生触电事故，就是靠近它也会发生触电事故，例如高压电弧触电、跨步电压触电，故C错误； D。站在干燥的木凳上的人手接触火线，由于电流不能回到零线，不能形成通路，故人不会触电，故D正确。 故选D。</p><p class="asrc">来源：《安全用电》（教师版）· 例题1</p></div></details></article>
 <article class="q" data-type="single" data-qid="h9-2"><div class="stem"><div class="qno">2</div><div class="text">在下面情况中，会造成触电事故的是（ ）<div class="opts"><span><b>A.</b>站在干燥的木凳上的人单手接触火线</span><span><b>B.</b>站在地上的人触到零线</span><span><b>C.</b>站在干燥的木凳上的人双手同时接触火线</span><span><b>D.</b>站在地上的人触到火线</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A 选项：木凳是绝缘体，当站在木凳上时单手接触火线，由于电流不能形成回路，不会触电，故A错误； B 选项：零线没有电压，所以接触零线不会触电，故B错误； C 选项：站在干燥的木凳上的人双手同时接触火线，由于电流不能回到零线，不能形成通路，不会触电。故C错误； D 选项：大地是导体，站在地上的人触到火线，电流通过人体流向大地，形成回路，会触电。故 D正确。 故选 D .</p><p class="asrc">来源：《安全用电》（教师版）· 第 5 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="h9-3"><div class="stem"><div class="qno">3</div><div class="text">用电千万条，安全第一条，下列关于安全用电的说法正确的是（ ）<div class="opts"><span><b>A.</b>人只要不接触带电体就不会发生触电事故</span><span><b>B.</b>用湿手拔用电器的插头</span><span><b>C.</b>只有大功率用电器才需要使用三孔插座</span><span><b>D.</b>发现有人触电时立即断开电源</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A 选项：人就算不接触带电体，在靠近高压站时也会容易触电，错误 B 选项：用湿手拔用电器的插头，更容易导电发生电击事件，错误； C 选项：使用三孔插座是接地防止漏电，不一定是大功率用电器才需要三孔插座，错误； D 选项：发现有人触电时立即断开电源，正确；故选 D .</p><p class="asrc">来源：《安全用电》（教师版）· 第 1 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="h9-4"><div class="stem"><div class="qno">4</div><div class="text">下列关于安全用电的说法中，你认为合理的是（ ）<div class="opts"><span><b>A.</b>洗衣机的三脚插头可以用两脚插头代替</span><span><b>B.</b>站在地面的人接触到零线，会使零线、人体、大地和供电设备构成闭合电路，发生触电事故</span><span><b>C.</b>只有同时触碰到零线和火线才会导致触电</span><span><b>D.</b>如果发生了触电事故，要立即切断电源</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A 选项：将家用洗衣机的三脚插头改成两脚，尽管不影响洗衣机的使用，但这是很危险的，一旦洗衣机漏电，人就会有触电危险，不符合安全用电要求，故A错误； B 选项：只接触零线，不接触火线，不会有电流经过人体，不会触电，故B错误； C 选项：人接触到火线，站在大地上也会有电流通过，发生触电，故C错误； D 选项：发现有人触电应该先切断电源，不能直接用手拉开，否则施救者也会触电，符合安全用电要求，故D正确。 故选 D .</p><p class="asrc">来源：《安全用电》（教师版）· 第 4 题</p></div></details></article>
+<article class="q" data-type="sol" data-qid="h9-5"><div class="stem"><div class="qno">5</div><div class="text"><span class="qtype sol">解答题</span><span class="qdiff">中等</span><span class="qstem">我们生活在电的时代，电能的广泛使用，使电能的社会需求日趋紧张．节约电能，提高能源的利用率是一个在国民经济中具有重要战略意义的问题．改造和淘汰陈旧的设备、采用高压输电是节约能源的重要措施．某电站与用户间距离为 10 km，输送的电功率为 6.0×10⁴ kW，每米输电导线的电阻为 1.8×10⁻³ Ω，若输电电压从 1.0×10⁵ V 提高到 3.0×10⁵ V．</span><div class="qfig"><div class="qfig"><svg viewBox="0 0 660 210" role="img" aria-label="短路检测电路图和小鸟站在高压线上的示意图">
+  <g>
+    <rect x="18" y="18" width="250" height="140" rx="8" fill="none" stroke="#94a3b8" stroke-dasharray="6 5"/>
+    <path d="M28 150 H240 M28 46 H240" fill="none" stroke="#334155" stroke-width="2"/>
+    <circle cx="110" cy="46" r="14" fill="#fff" stroke="#334155" stroke-width="2"/><text x="110" y="51" text-anchor="middle" class="sm">A</text>
+    <circle cx="180" cy="98" r="14" fill="#fff" stroke="#334155" stroke-width="2"/><text x="180" y="103" text-anchor="middle" class="sm">V</text>
+    <path d="M180 46 V84 M180 112 V150" fill="none" stroke="#334155" stroke-width="2"/>
+    <path d="M28 150 v-12 M28 138 h-8 v20 h16 v-20 h-8" fill="none" stroke="#334155" stroke-width="2"/>
+    <path d="M64 138 h26" fill="none" stroke="#334155" stroke-width="2"/>
+    <circle cx="58" cy="138" r="3" fill="#334155"/><circle cx="96" cy="138" r="3" fill="#334155"/>
+    <path d="M64 138 L88 128" stroke="#334155" stroke-width="2"/>
+    <path d="M240 46 H400 M240 150 H400" fill="none" stroke="#334155" stroke-width="2"/>
+    <path d="M382 84 l-14 12 l16 6 l-12 16" fill="none" stroke="#d64545" stroke-width="2.4"/>
+    <text x="143" y="182" text-anchor="middle" class="sm">图甲：短路位置检测</text>
+  </g>
+  <g transform="translate(430,0)">
+    <path d="M8 120 Q60 150 110 122 T210 120" fill="none" stroke="#64748b" stroke-width="2"/>
+    <path d="M60 28 V72 M160 28 V72" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <path d="M40 70 Q110 96 180 70" fill="none" stroke="#64748b" stroke-width="2"/>
+    <path d="M80 120 Q110 138 140 120" fill="none" stroke="#64748b" stroke-width="1.8"/>
+    <ellipse cx="112" cy="118" rx="13" ry="9" fill="#475569"/>
+    <circle cx="99" cy="110" r="6" fill="#475569"/>
+    <path d="M92 108 l-8 -2" stroke="#b45309" stroke-width="2"/>
+    <path d="M101 123 l-3 8 M114 123 l2 8" stroke="#b45309" stroke-width="2"/>
+    <text x="110" y="160" text-anchor="middle" class="sm">两脚间距离 5 cm</text>
+    <text x="110" y="182" text-anchor="middle" class="sm">图乙：站在高压线上的小鸟</text>
+  </g>
+</svg></div></div><ul class="subqs"><li><b>（1）</b>求输电线路损耗的电功率减少了多少？</li><li><b>（2）</b>现输电导线在某处发生了短路，为确定短路位置，检修员在电站利用电压表、电流表和电源接成如图甲所示电路进行检测．电压表的示数为 3.0 V，电流表的示数为 0.5 A，则短路的位置离电站的距离为多少？</li><li><b>（3）</b>安全用电的常识之一是不靠近高压电，而双脚站在高压线上的小鸟（两脚间距离为 5 cm，电阻为 10⁴ Ω）居然安然无恙（图乙），计算说明小鸟为什么不会触电死亡？在你的计算中运用了什么近似条件？</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>P = 6.0×10⁴ kW = 6.0×10⁷ W。提高电压前 I₁ = P/U₁ = 6.0×10⁷ W / 1.0×10⁵ V = 600 A；提高后 I₂ = P/U₂ = 6.0×10⁷ W / 3.0×10⁵ V = 200 A。两条输电线总电阻 R = 1.8×10⁻³ Ω/m × 10×10³ m × 2 = 36 Ω。减少的损耗功率 ΔP = I₁²R − I₂²R = (600 A)²×36 Ω − (200 A)²×36 Ω = 1.152×10⁷ W。</li><li><b>（2）</b>短路处与电站间导线的电阻 R′ = U/I = 3.0 V / 0.5 A = 6 Ω。导线长度 L = R′ / (1.8×10⁻³ Ω/m) = (10/3)×10³ m。短路位置离电站的距离 s = L/2 = (1/2)×(10/3)×10³ m ≈ 1.67×10³ m。</li><li><b>（3）</b>5 cm 长输电线的电阻 R线′ = 1.8×10⁻³ Ω/m × 5×10⁻² m = 9×10⁻⁵ Ω；小鸟两脚间的电压 U鸟 = I₂R线′ = 200 A × 9×10⁻⁵ Ω = 1.8×10⁻² V；通过小鸟的电流 I鸟 = U鸟/R鸟 = 1.8×10⁻² V / 10⁴ Ω = 1.8×10⁻⁶ A = 1.8 μA。通过小鸟的电流很小，所以小鸟不会触电死亡。近似条件：小鸟两脚间的导线与小鸟并联，计算时小鸟两脚间导线上的电流取值近似等于干路中的电流。</li></ul><p><strong>解析：</strong>（1）输电功率一定时，提高输电电压可以减小输电电流，由 P损 = I²R 可知线路损耗大大减小；注意输电线有两条，总电阻是距离对应电阻的 2 倍。（2）短路检测利用 R = U/I 求导线电阻，再由每米电阻求导线长度，注意长度是距离的 2 倍。（3）小鸟与两脚间的一小段导线并联，这段导线电阻极小，分得的电压极低，通过小鸟的电流只有微安级。</p><p class="tipk"><strong>点拨：</strong>远距离输电：P、U、I 关系中功率一定时 U 升高 I 减小；算输电线电阻或长度时别漏掉“两根导线”。</p><p class="asrc">来源：《生活用电--章节测试》（教师版）六、计算第 2 题</p></div></details></article>
 </div>
 </section>
 
@@ -1293,13 +1361,14 @@ details.ans summary:hover { filter: brightness(.97); }
   </article>
 
   <div class="quiz" id="quiz-e1" data-quiz="e1">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 5 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 6 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《磁现象 磁场》《电与磁（上）》《电与磁【易】》《习题集 电与磁A1》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="single" data-qid="e1-1"><div class="stem"><div class="qno">1</div><div class="text">关于小磁针，下列描述错误的是（ ）<div class="opts"><span><b>A.</b>小磁针能够吸引铁屑</span><span><b>B.</b>小磁针可以指南北</span><span><b>C.</b>小磁针周围存在磁场</span><span><b>D.</b>小磁针周围存在磁感线</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A。磁体能够吸引磁性材料，因此小磁针能够吸引铁屑。故A的说法正确，不合题意； B。小磁针在地磁场的作用下要指向南北方向，其中指南的叫南极，故B的说法正确，不合题意； C。任何磁体周围都存在着磁场，故C该选项正确；不合题意； D。磁感线是假想的线，并不是实际存在的。故D的说法错误，符合题意。 故选D。</p><p class="asrc">来源：《电与磁【易】》（教师版）· 第 1 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e1-2"><div class="stem"><div class="qno">2</div><div class="text">关于条形磁铁，下列描述错误的是（ ）<div class="opts"><span><b>A.</b>条形磁铁能够吸引铁屑</span><span><b>B.</b>条形磁铁不能指南北</span><span><b>C.</b>条形磁铁周围存在磁场</span><span><b>D.</b>条形磁铁不能吸引铜屑</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">B</span></p><p><strong>解析：</strong>AD。磁体能够吸引磁性材料，因此能够吸引铁屑，不能吸引铜屑，故AD正确； B。条形磁铁在地磁场的作用下指示南北方向，其中指南的叫南极，故B错误； C。任何磁体周围都存在磁场，故C正确。 故选B。</p><p class="asrc">来源：《电与磁（上）》（教师版）· 练习1</p></div></details></article>
 <article class="q" data-type="single" data-qid="e1-3"><div class="stem"><div class="qno">3</div><div class="text">两根钢条相互靠近时，能相互吸引，则（ ）<div class="opts"><span><b>A.</b>两钢条都是磁铁</span><span><b>B.</b>一根是磁铁，另一根一定不是磁铁</span><span><b>C.</b>两根钢条都不是磁铁</span><span><b>D.</b>一根为磁铁，另一根可能为磁铁</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>磁体的一个磁极可以和该磁级的异名磁极相互吸引；磁体也可以吸引铁、钴、镍等组成的物体。 故选D。</p><p class="asrc">来源：《磁现象 磁场》（教师版）· 练习2</p></div></details></article>
 <article class="q" data-type="single" data-qid="e1-4"><div class="stem"><div class="qno">4</div><div class="text">下列关于指南针的说法错误的是（ ）<div class="opts"><span><b>A.</b>指南针是一个磁体</span><span><b>B.</b>指南针折断后仍有两个磁极</span><span><b>C.</b>指南针能吸引铁、钴、镍等物质</span><span><b>D.</b>指南针指向不会受附近铁块的影响</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A 选项：指南针是一个磁体，指南针是根据磁极间的相互作用规律工作的，故A正确； B 选项：任何磁体都有两个极，所以指南针折断后每个磁体仍有两个磁极，故B正确； C 选项：具有磁性的物体吸引铁、钴、镍，故C正确； D 选项：指南针的指向会受到附近铁块的干扰，是由于铁块被磁化后干扰了附近的地磁场，故D 错误。 故选 D .</p><p class="asrc">来源：《习题集 电与磁A1》（教师版）· 第 4 题</p></div></details></article>
 <article class="q" data-type="fill" data-qid="e1-5"><div class="stem"><div class="qno">5</div><div class="text"><span class="qtype fill">填空</span>磁极间的相互作用是：同名磁极相互 <span class="blank" aria-label="空"></span>．</div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">排斥</span></p><p><strong>解析：</strong>根据磁极间的相互作用规律可知：同名磁极相互排斥，异名磁极相互吸引。</p><p class="asrc">来源：《磁现象 磁场》（教师版）· 例题2</p></div></details></article>
+<article class="q" data-type="sol" data-qid="e1-6"><div class="stem"><div class="qno">6</div><div class="text"><span class="qtype sol">解答题</span><span class="qdiff">中等</span><span class="qstem">阅读以下材料，回答相关问题．<br>铁磁性材料的磁化与退磁<br>铁磁性物质的结构与其他物质有所不同，它们本身就是由很多已经磁化的小区域组成的，这些磁化的小区域叫做“磁畴”．磁化前，各个磁畴的磁化方向不同，杂乱无章地混在一起，各个磁畴的作用在宏观上互相抵消，物体对外不显磁性．磁化过程中，由于外磁场的影响，磁畴的磁化方向有规律地排列起来，使得磁场大大加强．<br>有些铁磁性材料在外磁场撤去以后，磁畴的方向仍能很好地保持一致，物体具有很强的剩磁，这样的材料叫做硬磁性材料．有的铁磁性材料，外磁场撤去以后，磁畴的磁化方向又变得杂乱，物体没有明显的剩磁，这样的材料叫做软磁性材料．永磁体要有很强的剩磁，所以要用硬磁性材料制造．电磁铁要在通电时有磁性，断电时失去磁性，所以要用软磁性材料制造．<br>高温下，磁性材料的磁畴会被破坏；在受到剧烈震动时，磁畴的排列会被打乱，这些情况下材料都会产生退磁现象．</span><ul class="subqs"><li><b>（1）</b>磁化过程中，由于外磁场影响，铁磁性物质内磁畴的磁化方向有规律地排列起来，使得磁场 <span class="blank" aria-label="空"></span>．</li><li><b>（2）</b>电铃中的电磁铁是用 <span class="blank" aria-label="空"></span> 材料制造的．</li><li><b>（3）</b>为了保护磁卡上的信息，你认为应该怎样做？<span class="blank" aria-label="空"></span>．</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>加强。</li><li><b>（2）</b>软磁性材料。</li><li><b>（3）</b>避免高温环境和受到剧烈震动。</li></ul><p><strong>解析：</strong>磁化时磁畴方向变得一致，磁性增强；电磁铁需要“通电有磁、断电失磁”，应选软磁性材料；高温或剧烈震动会打乱磁畴排列导致退磁，所以磁卡要远离高温和剧烈震动。</p><p class="tipk"><strong>点拨：</strong>硬磁性材料剩磁强（做永磁体），软磁性材料容易磁化也容易退磁（做电磁铁铁芯）。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）四、科普文阅读第 1 题</p></div></details></article>
 </div>
 </section>
 
@@ -1505,12 +1574,13 @@ details.ans summary:hover { filter: brightness(.97); }
   </div>
 
   <div class="quiz" id="quiz-e4" data-quiz="e4">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 4 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 5 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《电生磁》《电与磁【易】》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="single" data-qid="e4-1"><div class="stem"><div class="qno">1</div><div class="text">发现电流磁效应的科学家是（ ）<div class="opts"><span><b>A.</b>牛顿</span><span><b>B.</b>奥斯特</span><span><b>C.</b>库仑</span><span><b>D.</b>欧姆</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">B</span></p><p><strong>解析：</strong>方法一：发现电流磁效应的科学家里奥斯特。 故选B。 方法二： A。牛顿在力学方面做出了卓越贡献，著名的牛顿三定律就是牛顿归纳总结的，故A不符合题意； B。奥斯特通过奥斯特实验揭示了电流周围存在磁场，成为第一个揭示电和磁联系的人，故B符合题意； C。库仑发现了电荷之间相互作用的规律--库仑定律，故C不符合题意； D。欧姆发现了通过导体的电流与导体两端电压、导体的电阻关系的欧姆定律，故D不符合题意。 故选B。</p><p class="asrc">来源：《电生磁》（教师版）· 例题1</p></div></details></article>
 <article class="q" data-type="single" data-qid="e4-2"><div class="stem"><div class="qno">2</div><div class="text">奥斯特实验说明了（ ）<div class="opts"><span><b>A.</b>电流与电压、电阻的关系</span><span><b>B.</b>电流周围存在磁场</span><span><b>C.</b>磁能生电</span><span><b>D.</b>磁体能吸引轻小物体</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">B</span></p><p><strong>解析：</strong>奥斯特将通电导线放于小磁针上方时发现小磁针发生了偏转，说明了通电导线周围存在着磁场，即电流可以产生磁场。 故选B。</p><p class="asrc">来源：《电生磁》（教师版）· 第 3 题</p></div></details></article>
 <article class="q" data-type="fill" data-qid="e4-3"><div class="stem"><div class="qno">3</div><div class="text"><span class="qtype fill">填空</span>大量实验表明，通电导线周围存在 <span class="blank" aria-label="空"></span>，这一现象叫作电流的磁效应．</div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">磁场</span></p><p><strong>解析：</strong>奥斯特实验等大量实验表明，通电导线周围存在磁场，这一现象叫作电流的磁效应。</p><p class="asrc">来源：《电生磁》（教师版）· 第 2 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e4-4"><div class="stem"><div class="qno">4</div><div class="text">首先发现通电直导线周围存在磁场的科学家是（ ）<div class="opts"><span><b>A.</b>安培</span><span><b>B.</b>奥斯特</span><span><b>C.</b>欧姆</span><span><b>D.</b>伏特</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">B</span></p><p><strong>解析：</strong>年丹麦物理学家奥斯特在人类历史上首先发现了通电直导线周围存在磁场，即电流的磁效应。 故选B。</p><p class="asrc">来源：《电与磁【易】》（教师版）· 第 2 题</p></div></details></article>
+<article class="q" data-type="exp" data-qid="e4-5"><div class="stem"><div class="qno">5</div><div class="text"><span class="qtype exp">实验题</span><span class="qdiff">中等</span><span class="qstem">在验证电流产生磁场的实验中，小东连接了实验电路．他把小磁针放在直导线 AB 的正下方，闭合开关后，发现小磁针指向不发生变化．经检查，各元件完好，电路连接无故障．</span><ul class="subqs"><li><b>（1）</b>请你猜想小磁针指向不发生变化的原因：<span class="blank" aria-label="空"></span>．</li><li><b>（2）</b>写出检验你的猜想是否正确的方法：<span class="blank" aria-label="空"></span>．</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>小磁针与直导线距离太远（或通电导体在小磁针位置处的磁场方向与地磁场方向重合）。</li><li><b>（2）</b>使小磁针尽量靠近直导线，静止时给直导线通电，观察小磁针指向是否变化；若小磁针指向变化，说明猜想正确；若小磁针指向不变化，说明猜想错误。</li></ul><p><strong>解析：</strong>电流周围存在磁场，但电流产生的磁场强弱与距离有关；小磁针离直导线太远时，电流的磁场太弱，小磁针几乎不偏转。检验时只改变小磁针到导线的距离，其他条件不变，观察通电前后小磁针指向是否改变。</p><p class="tipk"><strong>点拨：</strong>奥斯特实验成功的关键：导线要南北方向放置、小磁针要放在导线正下方且尽量靠近导线。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）三、实验与探究第 10 题</p></div></details></article>
 </div>
 </section>
 
@@ -1691,13 +1761,15 @@ details.ans summary:hover { filter: brightness(.97); }
   </div>
 
   <div class="quiz" id="quiz-e5" data-quiz="e5">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 5 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 7 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《电与磁--章节测试》《电与磁（中）》《电与磁【易】》《电磁铁 电磁继电器》《电与磁【中】》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="single" data-qid="e5-1"><div class="stem"><div class="qno">1</div><div class="text">对通电螺线管的认识，正确的是（ ）<div class="opts"><span><b>A.</b>它周围的磁场与蹄形磁铁相似</span><span><b>B.</b>它的磁场方向与电流方向无关，与电流大小也无关</span><span><b>C.</b>在它中间加上铁芯，磁性会增强</span><span><b>D.</b>通电螺线管的磁性与通电螺线管的线圈匝数无关</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">C</span></p><p class="tipk"><strong>点拨：</strong>通电螺线管外部磁场与条形磁体相似；磁场方向由电流方向决定；插入铁芯磁性增强；电流越大、匝数越多，磁性越强。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）· 第 6 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e5-2"><div class="stem"><div class="qno">2</div><div class="text">下列说法错误的是（ ）<div class="opts"><span><b>A.</b>螺线管周围一定存在磁场</span><span><b>B.</b>安培定则是用来判定电流方向与磁极方向的</span><span><b>C.</b>知道通电螺线管的南北极就可判断出电流的方向</span><span><b>D.</b>通电螺线管的磁极可以对调</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">A</span></p><p class="tipk"><strong>点拨：</strong>只有通电螺线管周围才存在磁场（A 错）；安培定则用来判定电流方向与磁极方向，知道磁极可反推电流方向，改变电流方向可使磁极对调（B、C、D 正确）。</p><p class="asrc">来源：《电与磁（中）》（教师版）· 例题3</p></div></details></article>
 <article class="q" data-type="single" data-qid="e5-3"><div class="stem"><div class="qno">3</div><div class="text">下列四种磁体产生的磁场，其磁场分布与其他三种磁体的磁场分布不同的是（ ）<div class="opts"><span><b>A.</b>条形磁铁</span><span><b>B.</b>地磁场</span><span><b>C.</b>通电直导线</span><span><b>D.</b>通电螺线管</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">C</span></p><p><strong>解析：</strong>条形磁铁的中间没有磁性，但在两端磁性最强；地磁场和通电螺线管的磁场特点与条形磁铁磁体的磁场相似；通电直导线磁场的分布就是以通电直导线为圆心的一个个同心圆，越靠近通电直导线，磁性越强，磁场分布就越密；所以通电直导线磁场分布与其他三种磁体的磁场分布不同。 故选C。</p><p class="asrc">来源：《电与磁【易】》（教师版）· 第 1 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e5-4"><div class="stem"><div class="qno">4</div><div class="text">许多自动控制的电路中都安装有电磁铁。关于电磁铁，下列说法中正确的是（ ）<div class="opts"><span><b>A.</b>电磁铁的铁芯，可以用铜棒代替</span><span><b>B.</b>电磁继电器中的磁体，可以使用永磁铁</span><span><b>C.</b>电磁铁磁性的强弱只与电流的大小有关</span><span><b>D.</b>电磁铁是根据电流的磁效应制成的</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A。电磁铁的铁芯需用软磁性材料制成，铜不是磁性材料，故不可以用铜棒代替，故A错误； B。电磁铁不是永久磁铁，它的磁性的有无跟电流的通断有关，所以电磁继电器中的磁体，不能使用永磁铁，故B错误； C。电磁铁的磁性强弱与电流的大小和线圈的匝数都有关，故C错误； D。电磁铁是利用电流的磁效应制成的，故D正确。 故选D。</p><p class="asrc">来源：《电磁铁 电磁继电器》（教师版）· 第 4 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e5-5"><div class="stem"><div class="qno">5</div><div class="text">有关电磁继电器的说法，正确的是（ ）<div class="opts"><span><b>A.</b>电磁继电器中的电磁铁的铁芯是一个永磁体，衔铁是由软磁性材料制成的</span><span><b>B.</b>电磁继电器中的电磁铁的铁芯和衔铁都是由软磁性材料制成的</span><span><b>C.</b>使用电磁继电器时，电磁铁中可以通入直流电，也可以通入交流电</span><span><b>D.</b>使用电磁继电器时，电磁铁中能通入直流电，而且电流的方向不能改变</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">B</span></p><p><strong>解析：</strong>能长期保持磁性的磁体叫永磁体，而不能长期保持磁性的磁体叫软铁，电磁铁要求通电时有磁性，断电时无磁性，所以铁芯用软磁性材料制成。衔铁也必须是软磁性材料，只有这样电磁继电器才能正常工作，所以选项正确。</p><p class="asrc">来源：《电与磁【中】》（教师版）· 第 1 题</p></div></details></article>
+<article class="q" data-type="exp" data-qid="e5-6"><div class="stem"><div class="qno">6</div><div class="text"><span class="qtype exp">实验题</span><span class="qdiff">中等</span><span class="qstem">实验名称：探究通电螺线管外部磁场特点．实验电路中有电源、开关、通电螺线管和若干小磁针．</span><ul class="subqs"><li><b>（1）</b>闭合开关 S 后，小磁针会发生偏转，说明通电螺线管与小磁针之间是通过 <span class="blank" aria-label="空"></span> 发生力的作用．</li><li><b>（2）</b>实验中选用小磁针是为了 <span class="blank" aria-label="空"></span>；实验过程中，把电池的正、负极位置对调，这样操作是为了研究 <span class="blank" aria-label="空"></span> 和 <span class="blank" aria-label="空"></span> 是否有关．</li><li><b>（3）</b>如果要探究“通电螺线管磁场强弱与电流大小的关系”，应在如图所示电路的基础上做怎样的改进？</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>磁场。</li><li><b>（2）</b>观察（描述）磁场方向；通电螺线管外部磁场方向；电流方向。</li><li><b>（3）</b>在电路中串联一个滑动变阻器。</li></ul><p><strong>解析：</strong>通电螺线管周围存在磁场，对小磁针有力的作用；小磁针静止时 N 极所指方向就是该点磁场方向。对调电源正负极改变了线圈中的电流方向，可研究磁场方向与电流方向的关系。要改变电流大小，需要串联滑动变阻器，通过移动滑片改变接入电路的电阻。</p><p class="tipk"><strong>点拨：</strong>探究“方向与电流方向”用对调电源正负极；探究“强弱与电流大小”要串联滑动变阻器。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）三、实验与探究第 4 题</p></div></details></article>
+<article class="q" data-type="exp" data-qid="e5-7"><div class="stem"><div class="qno">7</div><div class="text"><span class="qtype exp">实验题</span><span class="qdiff">中等</span><span class="qstem">实验室桌面上有符合要求的电源一个、小磁针一个、铁钉一个、开关一个、符合实验要求的漆包线、导线若干，请你设计一个实验证明：电磁铁某端的磁极是可以改变的．</span><ul class="subqs"><li><b>（1）</b>画出电路图（电磁铁可以画实物图）。</li><li><b>（2）</b>简述实验步骤和实验现象。</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>用漆包线缠绕在铁钉上制成电磁铁，把电磁铁与电源、开关串联成闭合回路；把小磁针放在电磁铁的一端附近（电路图：电源—开关—电磁铁线圈依次串联，小磁针置于电磁铁一端）。</li><li><b>（2）</b>①将漆包线缠绕在铁钉上制成电磁铁，按电路图连接电路；将小磁针放到电磁铁的一端，静止时闭合开关，观察小磁针 N 极的指向并记录。②断开开关，只将电源的正负极对调，再闭合开关，观察小磁针静止时的 N 极指向与原来相反。这说明电磁铁某端的磁极是可以改变的。</li></ul><p><strong>解析：</strong>电磁铁的磁极方向由线圈中的电流方向决定（安培定则）。只对调电源正负极，线圈中电流方向改变，电磁铁的 N、S 极随之对调，所以小磁针的指向与原来相反。</p><p class="tipk"><strong>点拨：</strong>改变电磁铁磁极：只改电流方向（对调电源正负极）；改变磁性强弱：改电流大小或线圈匝数。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）三、实验与探究第 12 题</p></div></details></article>
 </div>
 </section>
 
@@ -1844,13 +1916,17 @@ details.ans summary:hover { filter: brightness(.97); }
   </div>
 
   <div class="quiz" id="quiz-e6" data-quiz="e6">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 5 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 8 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《电动机》《电与磁【中】》《习题集：电与磁C》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="single" data-qid="e6-1"><div class="stem"><div class="qno">1</div><div class="text">一次家庭探究活动中，小明把一个正在发光的灯泡放到 U 形磁体中间，惊讶的发现了灯丝在晃动。关于这种现象，下列说法正确的是（ ）<div class="opts"><span><b>A.</b>灯丝晃动是一种电磁感应现象</span><span><b>B.</b>灯丝晃动是内能转化成了机械能</span><span><b>C.</b>灯丝晃动是受到磁体的吸引作用</span><span><b>D.</b>灯丝晃动是磁场对电流的作用</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>有电流通过的灯丝置于磁场中晃动，体现了通电导体在磁场中受到力的作用。在这个过程中，是电能转化为机械能。 故选D。</p><p class="asrc">来源：《电动机》（教师版）· 第 6 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e6-2"><div class="stem"><div class="qno">2</div><div class="text">利用磁场对通电导体产生力的作用来制造的电器是（ ）<div class="opts"><span><b>A.</b>电风扇</span><span><b>B.</b>发电机</span><span><b>C.</b>电铃</span><span><b>D.</b>电磁炉</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">A</span></p><p><strong>解析：</strong>A。电风扇利用电动机工作，其工作原理是通电导体在磁场中受力，故A符合题意； B。发电机的原理是电磁感应现象，故B不符合题意； C。电铃的主要元件是电磁铁，其原理是电流的磁效应，故C不符合题意； D。电磁炉的原理包括：电流的磁效应、电磁感应、电流的热效应，故D不符合题意。 故选A。</p><p class="asrc">来源：《电动机》（教师版）· 练习3</p></div></details></article>
 <article class="q" data-type="single" data-qid="e6-3"><div class="stem"><div class="qno">3</div><div class="text">如图是常用的带有多插孔的插排。小明家插排的指示灯已经损坏，但闭合开关后插孔上连接的用电器仍可以正常工作。某一天小明家装修时将切割机插入插排，切割机工作时，家中的空气开关出现了“跳闸”现象。则下列说法中正确的是（ ）<div class="opts"><span><b>A.</b>插排上的插孔与指示灯是串联关系</span><span><b>B.</b>“跳闸”的原因一定是电路发生了断路</span><span><b>C.</b>“跳闸”的原因一定是电路发生了短路</span><span><b>D.</b>“跳闸”的原因可能是电路总功率过大</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A。插排上的插孔与指示灯是并联的，故A错误； BCD。小明家将切割机插入插排，切割机工作时，家中的空气开关出现了“跳闸”现象，这说明切割机的功率过大，造成干路中电流过大，故D正确，BC错误。 故选D。</p><p class="asrc">来源：19-06-故障判断（教师版）· 例题1</p></div></details></article>
 <article class="q" data-type="single" data-qid="e6-4"><div class="stem"><div class="qno">4</div><div class="text">关于直流电动机，下列说法中正确的是（ ）<div class="opts"><span><b>A.</b>直流电动机是利用电磁感应原理工作的</span><span><b>B.</b>直流电动机工作时将机械能转化成电能</span><span><b>C.</b>直流电动机的换向器是两个彼此绝缘的铜半环</span><span><b>D.</b>直流电动机中的电流方向和磁场方向同时改变，电动机的转向也随之改变</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">C</span></p><p><strong>解析：</strong>A. 直流电动机是利用通电线圈在磁场中受力转动的原理工作的，故A错误； B. 直流电动机工作时将电能转化成机械能，故B错误； C. 直流电动机的换向器是两个彼此绝缘的铜半环，故C正确； D. 直流电动机中的电流方向和磁场方向同时改变，电动机的转向不会随之改变，故D错误。 故选C。</p><p class="asrc">来源：《电动机》（教师版）· 第 5 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e6-5"><div class="stem"><div class="qno">5</div><div class="text">直流电动机是电动自行车的核心部件，其工作原理是（ ）<div class="opts"><span><b>A.</b>电磁感应</span><span><b>B.</b>电流的磁效应</span><span><b>C.</b>磁极间的相互作用</span><span><b>D.</b>磁场对电流的作用</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>A。电磁感应是发电机的原理，故A不符合题意； B。带电磁铁的元件，如电铃、电磁起重机、空气开关、电磁继电器等工作原理是电流的磁效应，故B不符合题意； C。磁极间的相互作用：同名磁极相互排斥、异名磁极相互吸引，故C不符合题意； D。直流电动机的工作原理是：通电导体在磁场中受到磁场力的作用，故D符合题意。 故选D。</p><p class="asrc">来源：《习题集 电与磁C》（教师版）· 第 1 题</p></div></details></article>
+<article class="q" data-type="exp" data-qid="e6-6"><div class="stem"><div class="qno">6</div><div class="text"><span class="qtype exp">实验题</span><span class="qdiff">中等</span><span class="qstem">小丽利用实验装置进行电磁学实验．</span><ul class="subqs"><li><b>（1）</b>在实验中，当闭合开关后，可观察到磁场中的金属棒 ab 在导轨上向左运动，这说明 <span class="blank" aria-label="空"></span> 对通电导体有力的作用．若只对调电源正负极接线，金属棒 ab 会向右运动，这说明通电导体在磁场中受力的方向与 <span class="blank" aria-label="空"></span> 有关．</li><li><b>（2）</b>物理课后，小丽制作了“神奇转框”：金属框的上部中央位置与电池正极相连，下部紧贴在与电池负极相连的柱形物两侧，于是金属框就可以绕电池转动起来．柱形物的材料应具有较好的导电性和 <span class="blank" aria-label="空"></span> 性．</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>磁场；电流方向。</li><li><b>（2）</b>磁。</li></ul><p><strong>解析：</strong>通电导体在磁场中受到磁场力的作用；受力方向与电流方向和磁场方向都有关，只改变其中一个方向，受力方向反向。神奇转框中柱形物既要导电（与电池负极、金属框构成回路），又要有磁性（提供磁场），所以应具有较好的导电性和磁性。</p><p class="tipk"><strong>点拨：</strong>磁场对电流的作用：电能→机械能，制电动机；只改变电流方向或磁场方向，受力方向改变。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）三、实验与探究第 8 题</p></div></details></article>
+<article class="q" data-type="exp" data-qid="e6-7"><div class="stem"><div class="qno">7</div><div class="text"><span class="qtype exp">实验题</span><span class="qdiff">中等</span><span class="qstem">在探究“磁场对通电导体作用”的实验中，所用到的实验器材有：电源（可以用干电池替换）、U 形磁铁、导体棒 ab、金属导轨、开关、导线．若利用该装置探究“磁场对通电导体作用力的大小与电流大小是否有关”：</span><ul class="subqs"><li><b>（1）</b>除添加一块电流表外，还需要添加什么实验器材？</li><li><b>（2）</b>写出实验步骤。</li><li><b>（3）</b>画出实验数据记录表格。</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>滑动变阻器。</li><li><b>（2）</b>断开开关，按电路图将电流表和滑动变阻器串联接入电路；调节滑动变阻器的滑片到适当位置，闭合开关，记录电流表示数，同时观察导体棒 ab 滑行的距离（或滚动的快慢）；再调节滑动变阻器的滑片位置，重复实验并记录。</li><li><b>（3）</b>可设计如下表格（多次实验）：<div class="tbl-wrap"><table class="tbl"><thead><tr><th>实验次数</th><th>电流表示数 I / A</th><th>导体棒滑行距离 s / m</th><th>磁场对电流的作用力（由 s 反映）</th></tr></thead>
+<tbody><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr></tbody></table></div></li></ul><p><strong>解析：</strong>实验中通过滑动变阻器改变电路中的电流大小；磁场对通电导体作用力的大小不能直接测量，通过导体棒 ab 滑行的距离（或滚动快慢）来反映，这是转换法。每次实验控制磁体、导体棒等条件不变，只改变电流大小。</p><p class="tipk"><strong>点拨：</strong>设计实验题三件套：需要什么器材→怎么改（滑动变阻器改变电流）→看什么现象（导体棒滑行距离）。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）三、实验与探究第 13 题</p></div></details></article>
+<article class="q" data-type="sol" data-qid="e6-8"><div class="stem"><div class="qno">8</div><div class="text"><span class="qtype sol">解答题</span><span class="qdiff">中等</span><span class="qstem">小丽同学在学习了磁知识后，对磁现象很感兴趣．一天晚上，她在台灯下研究磁铁，偶然发现当磁铁靠近发光的台灯时，灯泡内的钨丝晃动了，于是她认为磁铁也能够吸引金属钨．要求只利用现有的装置，在不考虑温度对钨丝影响的情况下，请你通过实验证明小丽的观点是错误的．</span><ul class="subqs"><li><b>（1）</b>请你写出主要实验步骤和相应的实验现象。</li><li><b>（2）</b>请你解释一下，当磁铁靠近发光的台灯时，灯泡内的钨丝晃动的原因。</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>实验步骤：①将台灯熄灭，等待几分钟；②将磁铁靠近灯泡；③观察灯泡内的钨丝是否会晃动。实验现象：钨丝没有晃动。说明磁铁并没有吸引钨丝，小丽的观点是错误的。</li><li><b>（2）</b>钨丝通电后属于通电导体，通电导体在磁场中会受到力的作用；当磁铁靠近发光的台灯时，通电的钨丝在磁场中受力而晃动，并不是因为磁铁吸引金属钨。</li></ul><p><strong>解析：</strong>证伪实验的关键是控制变量：让钨丝中没有电流（熄灭台灯），其他条件不变，再用磁铁靠近，钨丝不晃动，说明磁铁不吸引钨。灯亮时钨丝中有电流，磁场对通电导体有力的作用，所以钨丝晃动。</p><p class="tipk"><strong>点拨：</strong>“磁铁吸引钨丝”还是“磁场对通电钨丝有力的作用”？让灯熄灭再试，一次对照就能证伪。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）三、实验与探究第 11 题</p></div></details></article>
 </div>
 </section>
 
@@ -1928,12 +2004,53 @@ details.ans summary:hover { filter: brightness(.97); }
   </div>
 
   <div class="quiz" id="quiz-e7" data-quiz="e7">
-<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 4 题</span></div>
+<div class="quiz-head"><h3>随堂练习</h3><span class="pill">共 5 题</span></div>
 <p class="quiz-src">题目来源（教师版）：《磁生电》《电与磁--章节测试》《习题集：电与磁A》（教师版）　·　每题均可在原 PDF 中按题干检索</p>
 <article class="q" data-type="single" data-qid="e7-1"><div class="stem"><div class="qno">1</div><div class="text">现在兴起的智能手机无线充电主要是运用电磁感应技术，当电源的电流通过充电底座中的送电金属线圈产生磁场，带有金属线圈的智能手机靠近该磁场就能接受磁场，产生电流，实现充电过程。以下设备也是利用“磁生电”工作的是（ ）<div class="opts"><span><b>A.</b>电磁起重机</span><span><b>B.</b>扬声器</span><span><b>C.</b>电烙铁</span><span><b>D.</b>动圈式话筒</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">D</span></p><p><strong>解析：</strong>从题意中知道，手机中的线圈，能将底座产生的变化的磁场转化为电流给手机电池充电，是利用电磁感应原理工作的； A。电磁起重机是利用电流的磁效应工作的，不符合题意，故A错误； B。扬声器是利用通电导体受到磁场力的作用工作的，不符合题意，故B错误； C。电烙铁是利用电流的热效应工作的，不符合题意，故C错误； D。动圈式话筒是利用闭合电路的一部分导体做切割磁感线运动能够产生感应电流，是电磁感应现象，符合题意，故D正确。 故选D。</p><p class="asrc">来源：《磁生电》（教师版）· 第 2 题</p></div></details></article>
 <article class="q" data-type="fill" data-qid="e7-2"><div class="stem"><div class="qno">2</div><div class="text"><span class="qtype fill">填空</span>科学家的每次重大发现，都有力地推进了人类文明的进程．法拉第发现了 <span class="blank" aria-label="空"></span> 现象，即磁生电，使人们发明了发电机，开辟了人类的电气化时代；发电机工作时把机械能转化为 <span class="blank" aria-label="空"></span> 能．</div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">电磁感应；电</span></p><p><strong>解析：</strong>英国物理学家法拉第发现了电磁感应现象，即“磁生电”，据此发明了发电机；发电机工作时把机械能转化为电能。</p><p class="asrc">来源：《磁生电》（教师版）· 第 8 题</p></div></details></article>
 <article class="q" data-type="single" data-qid="e7-3"><div class="stem"><div class="qno">3</div><div class="text">下列设备中，其原理是电磁感应现象的是（ ）<div class="opts"><span><b>A.</b>发电机</span><span><b>B.</b>电动机</span><span><b>C.</b>电磁继电器</span><span><b>D.</b>电磁起重机</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">A</span></p><p><strong>解析：</strong>A。发电机的前提是运动，结果是产生电流，利用电磁感应现象原理，故该选项正确； B。电动机的前提是供电，结果是产生运动，利用通电导体在磁场中受力的原理，故该选项错误； C。电磁继电器也是利用电流的磁效应，即利用衔铁被吸动而改变电路的闭合、断开情况进行工作，故该选项错误； D。电磁起重机是利用电流的磁效应的原理工作的，故该选项错误。 故选A。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）· 第 7 题</p></div></details></article>
 <article class="q" data-type="multi" data-qid="e7-4"><div class="stem"><div class="qno">4</div><div class="text"><span class="qtype multi">多选</span>下列关于电磁现象的说法，正确的是（ ）<div class="opts"><span><b>A.</b>导体能够产生磁场</span><span><b>B.</b>发电机是根据电磁感应现象制成的</span><span><b>C.</b>电磁铁磁性的强弱与电磁铁线圈的匝数有关</span><span><b>D.</b>只要导体在磁场中运动，就会产生感应电流</span></div></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><p class="akey">答案：<span class="ansval">BC</span></p><p><strong>解析：</strong>A。通电导线周围才存在着磁场，故A错误； B。发电机是利用电磁感应现象制成的，是将机械能转化为电能的过程，故B正确； C。据课本知识可知，电磁铁的磁性强弱与电流强弱、线圈的匝数等因素有关，故C正确； D。闭合电路的部分导体在磁场中做切割磁感线运动时，电路中才会产生感应电流，故D错误。 故选BC。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）· 第 3 题</p></div></details></article>
+<article class="q" data-type="exp" data-qid="e7-5"><div class="stem"><div class="qno">5</div><div class="text"><span class="qtype exp">实验题</span><span class="qdiff">中等</span><span class="qstem">如图所示，在探究“什么情况下磁可以生电”的实验中，保持磁体不动：</span><div class="qfig"><figure class="fig">
+  <svg viewBox="0 0 560 390" role="img" aria-label="探究感应电流的实验装置">
+    <defs>
+      <marker id="indA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M0,0 L10,5 L0,10 z" fill="#64748b"></path>
+      </marker>
+      <marker id="indG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0,0 L10,5 L0,10 z" fill="#1f7a4d"></path>
+      </marker>
+    </defs>
+    <!-- U 形磁体（底部弯折） -->
+    <path d="M106,200 V216 Q106,238 128,238 H432 Q454,238 454,216 V200" fill="none" stroke="#94a3b8" stroke-width="16" stroke-linecap="round"/>
+    <rect x="76" y="92" width="60" height="108" rx="6" fill="#fdecec" stroke="#d64545" stroke-width="1.8"/>
+    <rect x="424" y="92" width="60" height="108" rx="6" fill="#eaf1fd" stroke="#2f6fd0" stroke-width="1.8"/>
+    <text x="106" y="158" text-anchor="middle" class="b" style="font-size:24px;fill:#b91c1c">N</text>
+    <text x="454" y="158" text-anchor="middle" class="b" style="font-size:24px;fill:#1d4ed8">S</text>
+    <text x="62" y="82" class="sm">U 形磁体</text>
+    <!-- 磁感线 -->
+    <g stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4" fill="none" marker-end="url(#indA)">
+      <line x1="136" y1="112" x2="424" y2="112"/>
+      <line x1="136" y1="132" x2="424" y2="132"/>
+      <line x1="136" y1="172" x2="424" y2="172"/>
+      <line x1="136" y1="192" x2="424" y2="192"/>
+    </g>
+    <!-- 导体棒 ab -->
+    <line x1="300" y1="108" x2="300" y2="196" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+    <text x="300" y="102" text-anchor="middle" class="sm">a</text>
+    <text x="300" y="212" text-anchor="middle" class="sm">b</text>
+    <text x="314" y="220" class="sm">导体棒 ab</text>
+    <!-- 运动方向 -->
+    <line x1="344" y1="64" x2="424" y2="64" stroke="#1f7a4d" stroke-width="2.6" marker-end="url(#indG)"/>
+    <text x="432" y="68" class="sm" style="fill:#1f7a4d">v 向右运动</text>
+    <!-- 导线：a 端 → 灵敏电流计 → b 端，构成闭合电路 -->
+    <path d="M300,108 V48 H44 V330 H162" fill="none" stroke="#475569" stroke-width="2"/>
+    <path d="M300,196 V232 H516 V330 H198" fill="none" stroke="#475569" stroke-width="2"/>
+    <circle cx="180" cy="330" r="18" fill="#fff" stroke="#475569" stroke-width="1.8"/>
+    <text x="180" y="336" text-anchor="middle" class="b" style="font-size:14px">G</text>
+    <text x="206" y="346" class="sm">灵敏电流计</text>
+  </svg>
+  <figcaption>探究感应电流：电路必须闭合，且闭合电路的一部分导体在磁场中做切割磁感线运动，导体中才会产生感应电流。实验中通过灵敏电流计指针是否偏转（及偏转方向）来判断感应电流的有无和方向。</figcaption>
+</figure></div><ul class="subqs"><li><b>（1）</b>若使导线 ab 竖直向下运动，则灵敏电流计指针 <span class="blank" aria-label="空"></span>．</li><li><b>（2）</b>若使导线 ab 水平向右运动，发现灵敏电流计指针向左偏转；现让导线 ab 水平向左运动，则灵敏电流计指针向 <span class="blank" aria-label="空"></span>．</li><li><b>（3）</b>若使导线 ab 从图中所示位置斜向上运动，则灵敏电流计指针 <span class="blank" aria-label="空"></span>．</li></ul></div></div><details class="ans"><summary>查看答案与解析</summary><div class="ansbox"><ul class="subas"><li><b>（1）</b>不偏转。</li><li><b>（2）</b>右偏转。</li><li><b>（3）</b>偏转。</li></ul><p><strong>解析：</strong>产生感应电流的条件是：闭合电路的一部分导体做切割磁感线运动。图中蹄形磁体的磁场方向从上到下，导线竖直向下（或向上）运动时，运动方向与磁感线平行，不切割磁感线，不产生感应电流，指针不偏转；水平左右运动时切割磁感线，产生感应电流，且电流方向随运动方向改变，所以向右运动指针左偏、向左运动指针右偏；斜向上运动时导体斜着切割磁感线，也会产生感应电流，指针偏转。</p><p class="tipk"><strong>点拨：</strong>判断有无感应电流：一看电路是否闭合，二看导体是否做“切割磁感线”运动（运动方向与磁感线不平行）。</p><p class="asrc">来源：《电与磁--章节测试》（教师版）三、实验与探究第 9 题</p></div></details></article>
 </div>
 </section>
 
@@ -2119,7 +2236,7 @@ details.ans summary:hover { filter: brightness(.97); }
 
 <footer class="foot">
   <div class="wrap">
-    <p><strong>题目来源：</strong>本页 92 道练习题逐字取自本地《学而思初中物理思维同步讲义 + 1–3 层次习题集（人教版）· 九年级全册》第十九章「生活用电」、第二十章「电与磁」教师版 PDF（本页顺序：第十九章 家庭电路 → 第二十章 电与磁；每章内部再按本地讲义的小节拆分）；答案与解析依据教师版（每题下方标注了出处文件与题号），未自行编写新题；个别题目在原卷文字层缺符号（如 N/S 极、数值）的，已对照原页补全。</p>
+    <p><strong>题目来源：</strong>本页 103 道练习题逐字取自本地《学而思初中物理思维同步讲义 + 1–3 层次习题集（人教版）· 九年级全册》第十九章「生活用电」、第二十章「电与磁」教师版 PDF（本页顺序：第十九章 家庭电路 → 第二十章 电与磁；每章内部再按本地讲义的小节拆分）；答案与解析依据教师版（每题下方标注了出处文件与题号），未自行编写新题；个别题目在原卷文字层缺符号（如 N/S 极、数值）的，已对照原页补全。</p>
     <p><strong>使用：</strong>本页离线可用——把本文件与同目录的 <code>lib/</code> 文件夹一起复制，双击打开即可；公式由本地 KaTeX 渲染，不联网。</p>
     <p><strong>口径：</strong>依据两张导图（“家庭电路”“电与磁”）与本地讲义的章节拆分，组织成 19 个小节；讲解中补充了讲义展开的细节、实验方法与易错辨析。</p>
   </div>
